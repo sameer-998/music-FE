@@ -1,0 +1,31 @@
+/* *{
+    background-color:black;
+} */
+
+#imgBG {
+    width: 340px;
+    height: 350px;
+  /* background-image: url("https://i.pinimg.com/736x/be/7d/62/be7d62af9f1be0f9ab10b7224312c194.jpg");
+  background-repeat: no-repeat;
+  background-size: cover; */
+  background-color: black;
+  border-radius: 10px;
+  
+}
+
+input{
+    border-radius: 10px ;
+    text-align: center;
+    margin: 10px;
+   margin-left: 73px;
+   padding: 5px;
+   margin-top: -3px;
+   background-color:white
+}
+
+.btn{
+    background-color: blue;
+    color: white;
+    margin-left: 105px;
+
+}
